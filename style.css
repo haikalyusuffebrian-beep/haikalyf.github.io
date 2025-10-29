@@ -1,0 +1,17 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffffff 0%, #fbfbfb 100%);
+    color: rgb(255, 33, 33);
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* Warna link default */
+/* Saat mouse diarahkan ke link */
+a:hover {
+    color: #00ffff; /* biru muda */
+}
+/* Setelah link dikunjungi */
+a:visited {
+    color: #ff66ff; /* pink */
+}
